@@ -61,4 +61,6 @@ property of their authors and publishers; only bibliographic metadata (title, au
 
 ## Authors
 
-Replace with the group members' names and student numbers.
+Author 1 - Tochukwu Godwin Ugwuozor | 136439
+Author 2 - João Copeto | 110867
+Author 3 - Valerim da Silva | 142563
