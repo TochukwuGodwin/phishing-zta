@@ -1,0 +1,29 @@
+From: "Microsoft account team"
+ <account-security-noreply@accountprotection.microsoft.com>
+To: ana@ourcompany.example
+Subject: Microsoft account security info
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=microsoft.com; dkim=pass header.d=microsoft.com; dmarc=pass
+ header.from=microsoft.com
+X-Domain-Age-Days: 9000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3542500219173652283=="
+
+--===============3542500219173652283==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Ana, a new security info was added to your account. If this was not you, s=
+ign in and review your activity.
+
+--===============3542500219173652283==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hi Ana, a new security info was added to your account.</p><a href=3D"https=
+://account.microsoft.com/activity">Review activity</a>
+
+--===============3542500219173652283==--

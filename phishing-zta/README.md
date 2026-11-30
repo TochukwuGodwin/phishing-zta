@@ -18,23 +18,29 @@ and which defences are most effective?
 | `data/samples/` | Defanged phishing samples for Part 2 (template and a constructed example only, no real payloads) |
 | `analysis/` | Python scripts: `reproduce_counts.py`, `levenshtein.py`, `risk_model.py`, `indicators.py` |
 | `figures/` | Figures used in the report (selection flow, statistics, Zero Trust flow) |
-| `report/` | Final report (Word) |
+| `prototype/` | Part 2 prototype (`phishscan`), tests and demo-data generator (see `prototype/README.md`) |
+| `results/` | Outputs on the constructed demonstration set and the Zero Trust simulation |
+| `results_real/` | Outputs on the 60 real emails (30 phishing, 30 legitimate): metrics, per-message indicators (no sender or subject text), prevalence |
+| `docs/` | Demonstration video script |
+| `report/` | Final reports: Part 1 and Part 2 (Word) |
 
 ## Reproducing the numbers in the report
 
 ```bash
 cd analysis
 python reproduce_counts.py   # Table 4, Figure 1 and Figure 2: record counts and statistics of the 51 studies
-python levenshtein.py        # worked example in Table 10 (d_L = 1, s = 0.89)
+python levenshtein.py        # example lookalike score (d_L = 1, s = 0.89)
 python risk_model.py         # illustrative layered model in Section 5.3 (about 5 credentials per 1,000; 0.05 with MFA)
 python indicators.py ../data/samples/samples_example.csv   # indicator coding on the constructed example
 ```
 
 Only the Python standard library is needed (Python 3.9+).
 
+**Part 2:** see `prototype/README.md`. The evaluation in `results/` uses a *constructed demonstration set* (`data/samples/demo/`) used for tests only, not real phishing mail; the real-sample evaluation is in `results_real/` (the raw real emails are not stored; the Colab notebook rebuilds the same random sample).
+
 ## Method in one paragraph
 
-Primary search on 1 November 2026: 84 records in IEEE Xplore and 445 in the ACM Digital Library (529 in total).
+Primary search on 4 November 2026: 84 records in IEEE Xplore and 445 in the ACM Digital Library (529 in total).
 One duplicate removed; stage 1 (title, keywords, abstract) kept 78; stage 2 selected 51 studies.
 The secondary string (adds review terms) returned 3 IEEE and 90 ACM records, all already in the primary set,
 and was used to find existing reviews and refine the research questions.
@@ -55,6 +61,4 @@ property of their authors and publishers; only bibliographic metadata (title, au
 
 ## Authors
 
-Author 1 - Tochukwu Godwin Ugwuozor | 136439 
-Author 2 - João Copeto | 110867 
-Author 3 - Valerim da Silva | 142563
+Replace with the group members' names and student numbers.

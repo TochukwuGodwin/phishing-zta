@@ -1,0 +1,27 @@
+From: "Parcel Carrier" <notify@carrier.example>
+To: ana@ourcompany.example
+Subject: Your parcel is on its way
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=carrier.example; dkim=pass header.d=carrier.example; dmarc=pass
+ header.from=carrier.example
+X-Domain-Age-Days: 2500
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1009764839990235807=="
+
+--===============1009764839990235807==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Ana, your parcel is on its way. Track it here.
+
+--===============1009764839990235807==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hello Ana, your parcel is on its way.</p><a href=3D"https://carrier-track.=
+example/t/5521">Track it</a>
+
+--===============1009764839990235807==--

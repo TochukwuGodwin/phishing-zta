@@ -1,0 +1,30 @@
+From: "ExampleService Security" <security@exampleservice.example>
+To: ana@ourcompany.example
+Subject: New sign-in to your account
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=exampleservice.example; dkim=pass
+ header.d=exampleservice.example; dmarc=pass
+ header.from=exampleservice.example
+X-Domain-Age-Days: 3650
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4621154813982345557=="
+
+--===============4621154813982345557==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Ana, we noticed a new sign-in. If this was not you, reset your password im=
+mediately.
+
+--===============4621154813982345557==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hi Ana, we noticed a new sign-in. If this was not you, <a href=3D"https://=
+accounts.exampleservice.example/security">reset your password</a> immediately=
+.</p>
+
+--===============4621154813982345557==--

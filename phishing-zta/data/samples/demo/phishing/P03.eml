@@ -1,0 +1,29 @@
+From: "ExampleService Billing" <billing@examp1eservice.example>
+To: ana@ourcompany.example
+Subject: Your invoice for October
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=examp1eservice.example; dkim=pass
+ header.d=examp1eservice.example; dmarc=pass
+ header.from=examp1eservice.example
+X-Domain-Age-Days: 5
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7429352470847153023=="
+
+--===============7429352470847153023==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Ana, your invoice for October is ready. Please sign in to review the payme=
+nt details.
+
+--===============7429352470847153023==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hi Ana, your invoice for October is ready. Please <a href=3D"https://examp=
+1eservice.example/invoices/oct">sign in</a> to review the payment details.</p>
+
+--===============7429352470847153023==--

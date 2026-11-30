@@ -1,0 +1,28 @@
+From: "Example Bank" <statements@examplebank.example>
+To: ana@ourcompany.example
+Subject: Your statement is ready
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=examplebank.example; dkim=pass header.d=examplebank.example;
+ dmarc=pass header.from=examplebank.example
+X-Domain-Age-Days: 5000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0191874540493018051=="
+
+--===============0191874540493018051==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Ana, your October statement is ready. Sign in to your online banking to =
+view it.
+
+--===============0191874540493018051==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear Ana, your October statement is ready. <a href=3D"https://www.exampleb=
+ank.example/login">Sign in to view</a>.</p>
+
+--===============0191874540493018051==--

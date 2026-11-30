@@ -1,0 +1,28 @@
+From: "Microsoft Account Team" <security-noreply@micr0soft.example>
+To: ana@ourcompany.example
+Subject: Action required: unusual sign-in, mailbox suspended in 24 hours
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=fail
+ smtp.mailfrom=micr0soft.example; dkim=none header.d=micr0soft.example;
+ dmarc=fail header.from=micr0soft.example
+X-Domain-Age-Days: 6
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1915302983610185909=="
+
+--===============1915302983610185909==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear user, verify your account now or access will be suspended.
+
+--===============1915302983610185909==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear user, verify your account now or access will be suspended.</p><a href=
+=3D"https://login.micr0soft.example/verify?id=3D8391">https://account.microso=
+ft.com/verify</a>
+
+--===============1915302983610185909==--

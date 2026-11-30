@@ -1,0 +1,28 @@
+From: "HR Team" <hr@ourcompany.example>
+To: ana@ourcompany.example
+Subject: Benefits enrolment now open
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=ourcompany.example; dkim=pass header.d=ourcompany.example;
+ dmarc=pass header.from=ourcompany.example
+X-Domain-Age-Days: 3650
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8154733410970492844=="
+
+--===============8154733410970492844==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear colleagues, benefits enrolment is open until the end of the month. Detai=
+ls are on the intranet.
+
+--===============8154733410970492844==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear colleagues, benefits enrolment is open until the end of the month.</p=
+><a href=3D"https://intranet.ourcompany.example/benefits">Intranet</a>
+
+--===============8154733410970492844==--

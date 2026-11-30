@@ -1,0 +1,29 @@
+From: "Conference 2026" <info@conference2026.example>
+To: ana@ourcompany.example
+Subject: Registration confirmed
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=conference2026.example; dkim=pass
+ header.d=conference2026.example; dmarc=pass
+ header.from=conference2026.example
+X-Domain-Age-Days: 900
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7107845626143959161=="
+
+--===============7107845626143959161==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear participant, your registration is confirmed. Programme and venue details=
+ are below.
+
+--===============7107845626143959161==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear participant, your registration is confirmed.</p><a href=3D"https://ma=
+il.conference-events.example/c/77">Programme</a>
+
+--===============7107845626143959161==--

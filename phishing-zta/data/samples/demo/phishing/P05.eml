@@ -1,0 +1,14 @@
+From: "DHL Delivery" <tracking@dhI-parcel.example>
+To: ana@ourcompany.example
+Subject: Parcel on hold
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=fail
+ smtp.mailfrom=dhI-parcel.example; dkim=fail header.d=dhI-parcel.example;
+ dmarc=fail header.from=dhI-parcel.example
+X-Domain-Age-Days: 3
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear customer, your parcel is on hold. Pay the small fee here: https://bit.ly=
+/3xYz12 within 24 hours.

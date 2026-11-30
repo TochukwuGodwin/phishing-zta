@@ -1,0 +1,27 @@
+From: "Acme Supplies" <billing@acme-supplies.example>
+To: ana@ourcompany.example
+Subject: Invoice 20311
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=acme-supplies.example; dkim=pass
+ header.d=acme-supplies.example; dmarc=pass header.from=acme-supplies.example
+X-Domain-Age-Days: 2900
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1581316298287220774=="
+
+--===============1581316298287220774==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello, please find invoice 20311 attached. Payment is due at the end of the m=
+onth.
+
+--===============1581316298287220774==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_20311.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQ=
+
+--===============1581316298287220774==--

@@ -1,0 +1,4 @@
+setup,mean_compromised_24h,mean_phishing_mails_sent,share_runs_contained,mean_hours_to_containment
+A: no controls,499.98,133180,0.0,
+B: phishing-resistant MFA only,1.23,534,0.0,
+C: MFA + Zero Trust containment,1.01,65,0.999,3.21

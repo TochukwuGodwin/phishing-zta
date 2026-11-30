@@ -1,0 +1,27 @@
+From: "Acme Payments" <remit@acme-payments.example>
+To: ana@ourcompany.example
+Subject: Remittance advice
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=acme-payments.example; dkim=pass
+ header.d=acme-payments.example; dmarc=pass header.from=acme-payments.example
+X-Domain-Age-Days: 21
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6294736847006034804=="
+
+--===============6294736847006034804==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Please find the remittance advice attached. Open the attachment to view the p=
+ayment.
+
+--===============6294736847006034804==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="remittance_advice.html"
+MIME-Version: 1.0
+
+PGh0bWw+PC9odG1sPg==
+
+--===============6294736847006034804==--

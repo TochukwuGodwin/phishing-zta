@@ -1,0 +1,17 @@
+indicator,phishing_n,phishing_pct,legitimate_n,legitimate_pct
+new_domain,10,83.3,0,0.0
+urgency,7,58.3,3,25.0
+credential_request,7,58.3,4,33.3
+sender_mismatch,7,58.3,0,0.0
+generic_greeting,5,41.7,1,8.3
+off_domain_link,5,41.7,4,33.3
+lookalike_domain,4,33.3,0,0.0
+payment_request,3,25.0,1,8.3
+dmarc_fail,3,25.0,1,8.3
+auth_fail,3,25.0,1,8.3
+link_text_mismatch,2,16.7,0,0.0
+risky_attachment,2,16.7,0,0.0
+url_shortener,1,8.3,2,16.7
+ip_host,1,8.3,0,0.0
+punycode_or_at,1,8.3,0,0.0
+reply_to_mismatch,1,8.3,0,0.0

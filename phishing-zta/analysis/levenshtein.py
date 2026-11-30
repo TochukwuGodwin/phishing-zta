@@ -16,5 +16,5 @@ def similarity(a: str, b: str) -> float:
     return 1 - levenshtein(a, b) / max(len(a), len(b))
 
 if __name__ == "__main__":
-    # worked example from the report (Table 10): d_L = 1, s = 1 - 1/9 = 0.89
+    # example: d_L = 1, s = 1 - 1/9 = 0.89
     print(levenshtein("micr0soft", "microsoft"), round(similarity("micr0soft", "microsoft"), 2))

@@ -1,0 +1,37 @@
+{
+  "n_phishing": 30,
+  "n_legitimate": 30,
+  "threshold": 0.5,
+  "prototype": {
+    "TP": 14,
+    "FP": 1,
+    "FN": 16,
+    "TN": 29,
+    "precision": 0.933,
+    "recall": 0.467,
+    "f1": 0.622
+  },
+  "prototype_no_auth_headers": {
+    "TP": 14,
+    "FP": 1,
+    "FN": 16,
+    "TN": 29,
+    "precision": 0.933,
+    "recall": 0.467,
+    "f1": 0.622
+  },
+  "baseline_dmarc_fail": {
+    "TP": 1,
+    "FP": 0,
+    "FN": 29,
+    "TN": 30,
+    "precision": 1.0,
+    "recall": 0.033,
+    "f1": 0.065
+  },
+  "auth_headers_present": {
+    "phishing": 24,
+    "legitimate": 0
+  },
+  "skipped_unreadable": 0
+}

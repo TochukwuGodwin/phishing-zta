@@ -1,0 +1,15 @@
+From: "Course List" <course-list@lists.university.example>
+To: ana@ourcompany.example
+Subject: [Course] Reminder: exam room changes
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=lists.university.example; dkim=fail
+ header.d=lists.university.example; dmarc=fail
+ header.from=lists.university.example
+X-Domain-Age-Days: 6000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Forwarded from the course list: room changes for the exam are listed on the c=
+ourse page.

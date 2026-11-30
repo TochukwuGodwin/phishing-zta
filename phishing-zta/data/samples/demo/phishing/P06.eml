@@ -1,0 +1,11 @@
+From: "Mail Admin" <admin@mailbox-cleanup.example>
+To: ana@ourcompany.example
+Subject: Your mailbox is full
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=none; dkim=none; dmarc=none
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear user, your mailbox is full and will expire. Confirm your identity: http:=
+//192.0.2.45/login

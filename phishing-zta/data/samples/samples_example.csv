@@ -1,0 +1,2 @@
+sample_id,from_display,from_address,subject,body,link_text,link_target,urgency,generic_greeting,sender_mismatch,lookalike_domain,lookalike_score,link_target_differs_from_sender,link_text_mismatch
+EX01,Microsoft Account Team,security-noreply@micr0soft.example,"Action required: unusual sign-in, mailbox suspended in 24 hours","Dear user, verify your account now or access will be suspended.",https://account.microsoft.com/verify,hxxps://login.micr0soft[.]example/verify?id=8391,True,True,True,True,0.89,False,True

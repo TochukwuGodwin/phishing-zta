@@ -1,0 +1,13 @@
+From: "Rui Matos" <rui.matos@ourcompany.example>
+To: ana@ourcompany.example
+Subject: Team meeting on Thursday
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=ourcompany.example; dkim=pass header.d=ourcompany.example;
+ dmarc=pass header.from=ourcompany.example
+X-Domain-Age-Days: 3650
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi Ana, the team meeting is on Thursday at 10:00 in room 2. See you there.

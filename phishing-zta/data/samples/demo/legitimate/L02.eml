@@ -1,0 +1,29 @@
+From: "ExampleService News" <news@mail.exampleservice.example>
+To: ana@ourcompany.example
+Subject: Our November newsletter
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=exampleservice.example; dkim=pass
+ header.d=exampleservice.example; dmarc=pass
+ header.from=exampleservice.example
+X-Domain-Age-Days: 3650
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4669002960589693719=="
+
+--===============4669002960589693719==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear customer, here is what is new this month.
+
+--===============4669002960589693719==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear customer, here is what is new this month.</p><a href=3D"https://click=
+.mailer-track.example/u/123">Read more</a> <a href=3D"https://bit.ly/3newsltr=
+">Short link</a>
+
+--===============4669002960589693719==--

@@ -1,0 +1,28 @@
+From: "Rui Matos" <rui.matos@ourcompany.example>
+To: ana@ourcompany.example
+Subject: Updated holiday schedule
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=ourcompany.example; dkim=pass header.d=ourcompany.example;
+ dmarc=pass header.from=ourcompany.example
+X-Domain-Age-Days: 3
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4453135657930572256=="
+
+--===============4453135657930572256==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Ana, please review the updated holiday schedule. You will need to sign in =
+to view it.
+
+--===============4453135657930572256==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hi Ana, please review the updated holiday schedule. You will need to <a hr=
+ef=3D"https://sharepoint-docs.example/h/2026">sign in</a> to view it.</p>
+
+--===============4453135657930572256==--

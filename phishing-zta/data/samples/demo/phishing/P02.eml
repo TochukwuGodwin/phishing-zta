@@ -1,0 +1,30 @@
+From: "PayPal Support" <service@mailbox-service.example>
+To: ana@ourcompany.example
+Subject: Your account has been limited
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=mailbox-service.example; dkim=pass
+ header.d=mailbox-service.example; dmarc=pass
+ header.from=mailbox-service.example
+X-Domain-Age-Days: 12
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7657819770547056894=="
+
+--===============7657819770547056894==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear customer, we noticed unusual activity. Log in immediately to restore acc=
+ess.
+
+--===============7657819770547056894==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear customer, we noticed unusual activity. Log in immediately to restore =
+access.</p><a href=3D"https://mailbox-service.example/restore">Restore access=
+</a>
+
+--===============7657819770547056894==--

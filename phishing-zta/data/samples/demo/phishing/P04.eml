@@ -1,0 +1,15 @@
+From: "Anna Costa (CEO)" <office@ceo-desk.example>
+To: ana@ourcompany.example
+Subject: Quick favour
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Reply-To: anna.costa.ceo@mailhost.example
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=ceo-desk.example; dkim=pass header.d=ceo-desk.example;
+ dmarc=pass header.from=ceo-desk.example
+X-Domain-Age-Days: 40
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Are you at your desk? I need you to arrange a wire transfer today and I canno=
+t talk. Send me the bank details confirmation as soon as possible.

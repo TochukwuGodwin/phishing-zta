@@ -1,0 +1,30 @@
+From: "ExampleService" <no-reply@accounts.exampleservice.example>
+To: ana@ourcompany.example
+Subject: Your password reset code
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=exampleservice.example; dkim=pass
+ header.d=exampleservice.example; dmarc=pass
+ header.from=exampleservice.example
+X-Domain-Age-Days: 3650
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6904218902302852834=="
+
+--===============6904218902302852834==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Ana, you asked to reset your password. Use the link within 30 minutes. If =
+this was not you, ignore this email.
+
+--===============6904218902302852834==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hi Ana, you asked to reset your password. Use the link within 30 minutes.<=
+/p><a href=3D"https://accounts.exampleservice.example/reset?t=3Dabc">Reset pa=
+ssword</a>
+
+--===============6904218902302852834==--

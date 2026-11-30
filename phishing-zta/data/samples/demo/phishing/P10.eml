@@ -1,0 +1,28 @@
+From: "UEFA Compliance" <compliance@uefa-reports.example>
+To: ana@ourcompany.example
+Subject: Financial compliance report 2026
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=uefa-reports.example; dkim=pass header.d=uefa-reports.example;
+ dmarc=pass header.from=uefa-reports.example
+X-Domain-Age-Days: 14
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0293232869577659755=="
+
+--===============0293232869577659755==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please download the financial compliance report for your review.
+
+--===============0293232869577659755==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Please download the financial compliance report for your review.</p><a hre=
+f=3D"https://uefa-reports.example/download/report2026">Download financial com=
+pliance report</a>
+
+--===============0293232869577659755==--

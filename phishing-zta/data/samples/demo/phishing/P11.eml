@@ -1,0 +1,28 @@
+From: "DocuSign" <dse@docu-sign-secure.example>
+To: ana@ourcompany.example
+Subject: Document ready for your signature
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=docu-sign-secure.example; dkim=pass
+ header.d=docu-sign-secure.example; dmarc=pass
+ header.from=docu-sign-secure.example
+X-Domain-Age-Days: 11
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7660186657432343344=="
+
+--===============7660186657432343344==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Ana, a document from Finance is waiting for your signature.
+
+--===============7660186657432343344==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Hello Ana, a document from Finance is waiting for your signature.</p><a hr=
+ef=3D"https://docu-sign-secure.example/s/84771">www.docusign.net/review</a>
+
+--===============7660186657432343344==--

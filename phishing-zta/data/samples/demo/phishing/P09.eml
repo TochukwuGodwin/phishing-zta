@@ -1,0 +1,28 @@
+From: "IT Helpdesk" <it@company-it-support.example>
+To: ana@ourcompany.example
+Subject: Multi-factor update required
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=company-it-support.example; dkim=pass
+ header.d=company-it-support.example; dmarc=pass
+ header.from=company-it-support.example
+X-Domain-Age-Days: 18
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9106470278300229221=="
+
+--===============9106470278300229221==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+To keep access to your account, scan the QR code in the attached image and si=
+gn in within 2 hours.
+
+--===============9106470278300229221==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="scan-to-verify-qr.png"
+MIME-Version: 1.0
+
+iVBORw==
+
+--===============9106470278300229221==--

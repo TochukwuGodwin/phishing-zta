@@ -1,4 +1,4 @@
-"""Minimal indicator coder for Part 2 (Table 9 of the report).
+"""Minimal indicator coder for Part 2 (Section 7 of the report).
 Input : data/samples/samples.csv with columns
         sample_id, from_display, from_address, subject, body, link_text, link_target   (all DEFANGED)
 Output: data/samples/coded_samples.csv and the prevalence f_i = n_i / N (Equation 5)."""

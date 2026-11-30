@@ -1,0 +1,27 @@
+From: "Apple ID" <noreply@apple-id.example>
+To: ana@ourcompany.example
+Subject: Verify your Apple ID
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=fail
+ smtp.mailfrom=apple-id.example; dkim=pass header.d=apple-id.example;
+ dmarc=fail header.from=apple-id.example
+X-Domain-Age-Days: 9
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8955815868420656258=="
+
+--===============8955815868420656258==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear user, sign in to verify your account.
+
+--===============8955815868420656258==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Dear user, sign in to verify your account.</p><a href=3D"https://xn--appl-=
+9ra.example/signin">Verify now</a>
+
+--===============8955815868420656258==--

@@ -1,0 +1,13 @@
+From: "Rui Matos" <rui.matos@ourcompany.example>
+To: ana@ourcompany.example
+Subject: Please review before 5pm
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example; spf=pass
+ smtp.mailfrom=ourcompany.example; dkim=pass header.d=ourcompany.example;
+ dmarc=pass header.from=ourcompany.example
+X-Domain-Age-Days: 3650
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Urgent: please review the slides before 5pm. https://bit.ly/3slides
