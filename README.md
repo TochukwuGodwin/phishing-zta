@@ -1,4 +1,5 @@
 # Why Phishing Still Works: Analysing Modern Attacks and Evaluating Defences
+Note: all paths below are relative to the phishing-zta/ folder.
 
 Project for **Network and Information Systems Security** (Iscte – Instituto Universitário de Lisboa).
 This repository holds the material behind both parts of the project:
